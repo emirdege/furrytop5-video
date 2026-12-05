@@ -175,10 +175,11 @@
         "#catjump",
         "#athletic"
       ],
-      "durum": "bekliyor",
-      "paylasim_tarihi": null,
-      "youtube_id": null,
-      "planlanan": "2026-12-05T22:00:00+03:00"
+      "durum": "paylasildi",
+      "paylasim_tarihi": "2026-12-05T22:00:15+03:00",
+      "youtube_id": "vG9NUG_ApzI",
+      "planlanan": "2026-12-05T22:00:00+03:00",
+      "youtube_url": "https://youtube.com/shorts/vG9NUG_ApzI"
     },
     {
       "no": "009",
