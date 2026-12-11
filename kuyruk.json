@@ -309,10 +309,11 @@
         "#animalfriends",
         "#raccoon"
       ],
-      "durum": "bekliyor",
-      "paylasim_tarihi": null,
-      "youtube_id": null,
-      "planlanan": "2026-12-11T22:00:00+03:00"
+      "durum": "paylasildi",
+      "paylasim_tarihi": "2026-12-11T22:00:11+03:00",
+      "youtube_id": "YjQAB-CUCWo",
+      "planlanan": "2026-12-11T22:00:00+03:00",
+      "youtube_url": "https://youtube.com/shorts/YjQAB-CUCWo"
     },
     {
       "no": "015",
