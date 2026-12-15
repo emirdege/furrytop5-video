@@ -1,0 +1,21 @@
+{
+  "aciklama": "Yalnızca 'FT5 Test' senaryosu için (elle çalıştırılır, video PRIVATE yüklenir). 000-test-siralama: ffmpeg yer tutucu klipler, üçüncü taraf içerik yok.",
+  "videolar": [
+    {
+      "no": "001",
+      "klasor": "000-test-siralama",
+      "dosya": "test-001.mp4",
+      "video_url": "https://emirdege.github.io/furrytop5-video/videolar/test-001.mp4",
+      "yt_baslik": "FT5 pipeline test (private) #shorts",
+      "yt_aciklama": "Private test upload for the Furry Top 5 publishing pipeline. Placeholder clips only.\n\n#shorts #test",
+      "hashtagler": [
+        "#shorts",
+        "#test"
+      ],
+      "durum": "paylasildi",
+      "paylasim_tarihi": "2026-11-29T00:52:29+03:00",
+      "youtube_id": "_Vx8ITqhMvY",
+      "youtube_url": "https://youtube.com/shorts/_Vx8ITqhMvY"
+    }
+  ]
+}
